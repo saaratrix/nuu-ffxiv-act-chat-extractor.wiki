@@ -1,2 +1,2 @@
 Explanation for some larger features.
-* Deleting Lines
+* (Deleting Lines)[Delete-Lines]
